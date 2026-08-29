@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Aula05.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label
+                Text="Conta"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Entry
+                x:Name ="valorConta"
+                Text="Digite a Quantia"
+                />
+
+            <Label
+                Text="Valor da Gojeta:">
+                
+            </Label>
+
+            <Label
+                x:Name="ValorGorjetaLabel"
+                Text="R$00,00"
+            ></Label>
+
+            <Label
+                Text="Valor Total:"
+            ></Label>
+
+            <Label
+                x:Name="ValorTotalLabel"
+                Text="R$00,00"
+            ></Label>
+
+            <Label
+                Text="Porcentagem da Gorjeta:"
+            ></Label>
+
+            <Label
+                x:Name="PorcentagemGorjetaLabel"
+                Text="0%"/>
+
+            <Slider
+                Maximum="100"
+                Value="0"
+                x:Name="SelecionarPorcentagemGorjetaSlider"
+                SemanticProperties.Description="Porcentagem da Gorjeta"
+                ValueChanged="SelecionarPorcentagemGorjetaSlider_ValueChanged"/>
+
+            <Button
+                x:Name="Gorjeta15PorcentoBotao"
+                Text="15%"
+                Clicked="Gorjeta15PorcentoBotao_Clicked"/>
+
+            <Button
+                x:Name="Gorjeta20PorcentoBotao"
+                Text="20%"
+                Clicked="Gorjeta20PorcentoBotao_Clicked"/>
+
+            <Button
+                x:Name="ArredondarParaBaixoBotao"
+                Text="Arredondar Para Baixo"
+                Clicked="ArredondarParaBaixoBotao_Clicked"/>
+
+            <Button
+                x:Name="ArredondarParaCimaBotao"
+                Text="Arredondar Para Cima"
+                Clicked="ArredondarParaCimaBotao_Clicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
